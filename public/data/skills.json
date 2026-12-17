@@ -6,15 +6,15 @@
       "link": "https://github.com/anthropics/skills",
       "category": "Development Tooling",
       "source": "github-trending",
-      "stars": 208598,
-      "forks": 24427,
+      "stars": 208853,
+      "forks": 24450,
       "language": "Python",
       "topics": [
         "agent-skills"
       ],
       "pushed_at": "2026-12-04T17:29:03Z",
       "trending": true,
-      "crawled_at": "2026-12-16T13:07:47.187832"
+      "crawled_at": "2026-12-17T07:59:40.902677"
     },
     {
       "name": "garrytan/gstack",
@@ -22,8 +22,8 @@
       "link": "https://github.com/garrytan/gstack",
       "category": "Development Tooling",
       "source": "github-trending",
-      "stars": 144298,
-      "forks": 21423,
+      "stars": 144488,
+      "forks": 21440,
       "language": "TypeScript",
       "topics": [
         "agent-skills",
@@ -32,9 +32,9 @@
         "code-review",
         "codex"
       ],
-      "pushed_at": "2026-12-16T12:52:06Z",
+      "pushed_at": "2026-12-17T07:55:45Z",
       "trending": true,
-      "crawled_at": "2026-12-16T13:07:47.187856"
+      "crawled_at": "2026-12-17T07:59:40.902701"
     },
     {
       "name": "Leonxlnx/taste-skill",
@@ -42,8 +42,8 @@
       "link": "https://github.com/Leonxlnx/taste-skill",
       "category": "Image Generation",
       "source": "github-trending",
-      "stars": 129846,
-      "forks": 8807,
+      "stars": 130107,
+      "forks": 8823,
       "language": "JavaScript",
       "topics": [
         "agent-skills",
@@ -58,9 +58,9 @@
         "ui-design",
         "web-design"
       ],
-      "pushed_at": "2026-12-16T12:59:49Z",
+      "pushed_at": "2026-12-17T07:31:33Z",
       "trending": true,
-      "crawled_at": "2026-12-16T13:07:47.187863"
+      "crawled_at": "2026-12-17T07:59:40.902709"
     },
     {
       "name": "addyosmani/agent-skills",
@@ -68,8 +68,8 @@
       "link": "https://github.com/addyosmani/agent-skills",
       "category": "Development Tooling",
       "source": "github-trending",
-      "stars": 125191,
-      "forks": 13050,
+      "stars": 125358,
+      "forks": 13068,
       "language": "JavaScript",
       "topics": [
         "agent-skills",
@@ -81,7 +81,7 @@
       ],
       "pushed_at": "2026-12-03T05:46:19Z",
       "trending": true,
-      "crawled_at": "2026-12-16T13:07:47.187872"
+      "crawled_at": "2026-12-17T07:59:40.902720"
     },
     {
       "name": "thedotmack/claude-mem",
@@ -89,8 +89,8 @@
       "link": "https://github.com/thedotmack/claude-mem",
       "category": "Image Generation",
       "source": "github-trending",
-      "stars": 123083,
-      "forks": 10791,
+      "stars": 123176,
+      "forks": 10813,
       "language": "TypeScript",
       "topics": [
         "ai",
@@ -114,9 +114,9 @@
         "sqlite",
         "supermemory"
       ],
-      "pushed_at": "2026-12-16T12:17:27Z",
+      "pushed_at": "2026-12-17T06:36:30Z",
       "trending": true,
-      "crawled_at": "2026-12-16T13:07:45.527864"
+      "crawled_at": "2026-12-17T07:59:39.327381"
     },
     {
       "name": "paperclipai/paperclip",
@@ -124,8 +124,8 @@
       "link": "https://github.com/paperclipai/paperclip",
       "category": "Development Tooling",
       "source": "github-trending",
-      "stars": 122314,
-      "forks": 20440,
+      "stars": 122512,
+      "forks": 20468,
       "language": "TypeScript",
       "topics": [
         "acpx",
@@ -149,9 +149,9 @@
         "project-management",
         "workflow-automation"
       ],
-      "pushed_at": "2026-12-16T13:03:47Z",
+      "pushed_at": "2026-12-17T07:59:05Z",
       "trending": true,
-      "crawled_at": "2026-12-16T13:07:45.527896"
+      "crawled_at": "2026-12-17T07:59:39.327416"
     },
     {
       "name": "nexu-io/open-design",
@@ -159,8 +159,8 @@
       "link": "https://github.com/nexu-io/open-design",
       "category": "Image Generation",
       "source": "github-trending",
-      "stars": 112418,
-      "forks": 12613,
+      "stars": 112538,
+      "forks": 12633,
       "language": "TypeScript",
       "topics": [
         "agent-skills",
@@ -184,9 +184,9 @@
         "ui-generator",
         "vibe-coding"
       ],
-      "pushed_at": "2026-12-16T12:39:32Z",
+      "pushed_at": "2026-12-17T05:42:32Z",
       "trending": true,
-      "crawled_at": "2026-12-16T13:07:47.187881"
+      "crawled_at": "2026-12-17T07:59:40.902731"
     },
     {
       "name": "tt-a1i/archify",
@@ -194,8 +194,8 @@
       "link": "https://github.com/tt-a1i/archify",
       "category": "Image Generation",
       "source": "github-trending",
-      "stars": 111288,
-      "forks": 7639,
+      "stars": 111610,
+      "forks": 7632,
       "language": "JavaScript",
       "topics": [
         "agent-skills",
@@ -219,9 +219,9 @@
         "system-design",
         "visualization"
       ],
-      "pushed_at": "2026-12-16T01:25:17Z",
+      "pushed_at": "2026-12-17T03:32:10Z",
       "trending": true,
-      "crawled_at": "2026-12-16T13:07:45.527906"
+      "crawled_at": "2026-12-17T07:59:39.327428"
     },
     {
       "name": "heygen-com/hyperframes",
@@ -229,8 +229,8 @@
       "link": "https://github.com/heygen-com/hyperframes",
       "category": "Image Generation",
       "source": "github-trending",
-      "stars": 107869,
-      "forks": 10157,
+      "stars": 109139,
+      "forks": 10169,
       "language": "TypeScript",
       "topics": [
         "agent-skills",
@@ -254,9 +254,9 @@
         "video-editor",
         "video-generation"
       ],
-      "pushed_at": "2026-12-16T12:54:01Z",
+      "pushed_at": "2026-12-17T07:50:02Z",
       "trending": true,
-      "crawled_at": "2026-12-16T13:07:47.187891"
+      "crawled_at": "2026-12-17T07:59:40.902742"
     },
     {
       "name": "KnowifyLab/Understand-Anything",
@@ -264,8 +264,8 @@
       "link": "https://github.com/KnowifyLab/Understand-Anything",
       "category": "Development Tooling",
       "source": "github-trending",
-      "stars": 96634,
-      "forks": 8211,
+      "stars": 96722,
+      "forks": 8215,
       "language": "TypeScript",
       "topics": [
         "antigravity-skills",
@@ -286,9 +286,9 @@
         "understandcode",
         "vibe-coding"
       ],
-      "pushed_at": "2026-12-16T07:41:41Z",
+      "pushed_at": "2026-12-17T07:04:20Z",
       "trending": true,
-      "crawled_at": "2026-12-16T13:07:45.527921"
+      "crawled_at": "2026-12-17T07:59:39.327447"
     },
     {
       "name": "career-ops-hq/career-ops",
@@ -296,8 +296,8 @@
       "link": "https://github.com/career-ops-hq/career-ops",
       "category": "Development Tooling",
       "source": "github-trending",
-      "stars": 88894,
-      "forks": 16139,
+      "stars": 89055,
+      "forks": 16167,
       "language": "JavaScript",
       "topics": [
         "agent-skills",
@@ -321,9 +321,9 @@
         "open-source",
         "resume"
       ],
-      "pushed_at": "2026-12-16T11:23:04Z",
+      "pushed_at": "2026-12-16T22:17:48Z",
       "trending": true,
-      "crawled_at": "2026-12-16T13:07:47.187907"
+      "crawled_at": "2026-12-17T07:59:40.902761"
     },
     {
       "name": "mvanhorn/last30days-skill",
@@ -331,8 +331,8 @@
       "link": "https://github.com/mvanhorn/last30days-skill",
       "category": "Image Generation",
       "source": "github-trending",
-      "stars": 84950,
-      "forks": 7708,
+      "stars": 85189,
+      "forks": 7705,
       "language": "Python",
       "topics": [
         "agent-skills",
@@ -356,9 +356,9 @@
         "twitter",
         "youtube"
       ],
-      "pushed_at": "2026-12-16T06:26:29Z",
+      "pushed_at": "2026-12-17T06:26:58Z",
       "trending": true,
-      "crawled_at": "2026-12-16T13:07:47.187915"
+      "crawled_at": "2026-12-17T07:59:40.902769"
     },
     {
       "name": "cathrynlavery/diagram-design",
@@ -366,8 +366,8 @@
       "link": "https://github.com/cathrynlavery/diagram-design",
       "category": "Image Generation",
       "source": "github-trending",
-      "stars": 82439,
-      "forks": 5690,
+      "stars": 82574,
+      "forks": 5680,
       "language": "HTML",
       "topics": [
         "agent-skills",
@@ -381,7 +381,7 @@
       ],
       "pushed_at": "2026-12-16T00:51:18Z",
       "trending": true,
-      "crawled_at": "2026-12-16T13:07:47.187921"
+      "crawled_at": "2026-12-17T07:59:40.902777"
     },
     {
       "name": "ComposioHQ/awesome-claude-skills",
@@ -389,8 +389,8 @@
       "link": "https://github.com/ComposioHQ/awesome-claude-skills",
       "category": "Development Tooling",
       "source": "github-trending",
-      "stars": 81736,
-      "forks": 10342,
+      "stars": 81781,
+      "forks": 10362,
       "language": "Python",
       "topics": [
         "agent-skills",
@@ -413,7 +413,7 @@
       ],
       "pushed_at": "2026-09-18T07:16:11Z",
       "trending": true,
-      "crawled_at": "2026-12-16T13:07:47.187931"
+      "crawled_at": "2026-12-17T07:59:40.902788"
     },
     {
       "name": "blader/humanizer",
@@ -421,8 +421,8 @@
       "link": "https://github.com/blader/humanizer",
       "category": "Development Tooling",
       "source": "github-trending",
-      "stars": 81310,
-      "forks": 6465,
+      "stars": 81601,
+      "forks": 6491,
       "language": "Python",
       "topics": [
         "agent-skills",
@@ -441,7 +441,7 @@
       ],
       "pushed_at": "2026-12-13T07:49:04Z",
       "trending": true,
-      "crawled_at": "2026-12-16T13:07:47.187940"
+      "crawled_at": "2026-12-17T07:59:40.902799"
     },
     {
       "name": "code-yeongyu/oh-my-openagent",
@@ -449,8 +449,8 @@
       "link": "https://github.com/code-yeongyu/oh-my-openagent",
       "category": "Document Parsing",
       "source": "github-trending",
-      "stars": 71532,
-      "forks": 5869,
+      "stars": 71560,
+      "forks": 5872,
       "language": "TypeScript",
       "topics": [
         "ai",
@@ -469,9 +469,9 @@
         "tui",
         "typescript"
       ],
-      "pushed_at": "2026-12-16T13:00:08Z",
+      "pushed_at": "2026-12-17T07:54:50Z",
       "trending": true,
-      "crawled_at": "2026-12-16T13:07:45.527926"
+      "crawled_at": "2026-12-17T07:59:39.327453"
     },
     {
       "name": "ayghri/i-have-adhd",
@@ -479,8 +479,8 @@
       "link": "https://github.com/ayghri/i-have-adhd",
       "category": "Development Tooling",
       "source": "github-trending",
-      "stars": 66724,
-      "forks": 3941,
+      "stars": 66816,
+      "forks": 3945,
       "language": "Python",
       "topics": [
         "adhd",
@@ -492,7 +492,7 @@
       ],
       "pushed_at": "2026-12-10T06:09:59Z",
       "trending": true,
-      "crawled_at": "2026-12-16T13:07:45.527936"
+      "crawled_at": "2026-12-17T07:59:39.327464"
     },
     {
       "name": "coreyhaines31/marketingskills",
@@ -500,8 +500,8 @@
       "link": "https://github.com/coreyhaines31/marketingskills",
       "category": "Development Tooling",
       "source": "github-trending",
-      "stars": 66659,
-      "forks": 9959,
+      "stars": 66798,
+      "forks": 9981,
       "language": "JavaScript",
       "topics": [
         "agent-skills",
@@ -527,7 +527,7 @@
       ],
       "pushed_at": "2026-12-16T00:16:16Z",
       "trending": true,
-      "crawled_at": "2026-12-16T13:07:45.527949"
+      "crawled_at": "2026-12-17T07:59:39.327480"
     },
     {
       "name": "emilkowalski/skills",
@@ -535,8 +535,8 @@
       "link": "https://github.com/emilkowalski/skills",
       "category": "Web Design",
       "source": "github-trending",
-      "stars": 65901,
-      "forks": 3994,
+      "stars": 66182,
+      "forks": 4019,
       "language": "Markdown",
       "topics": [
         "agent-skills",
@@ -546,9 +546,9 @@
         "cursor",
         "design-engineering"
       ],
-      "pushed_at": "2026-12-13T12:40:03Z",
+      "pushed_at": "2026-12-16T18:13:35Z",
       "trending": true,
-      "crawled_at": "2026-12-16T13:07:47.187945"
+      "crawled_at": "2026-12-17T07:59:40.902806"
     },
     {
       "name": "K-Dense-AI/scientific-agent-skills",
@@ -556,8 +556,8 @@
       "link": "https://github.com/K-Dense-AI/scientific-agent-skills",
       "category": "Development Tooling",
       "source": "github-trending",
-      "stars": 60715,
-      "forks": 5279,
+      "stars": 60795,
+      "forks": 5288,
       "language": "Python",
       "topics": [
         "agent-skills",
@@ -580,7 +580,7 @@
       ],
       "pushed_at": "2026-12-14T09:21:10Z",
       "trending": true,
-      "crawled_at": "2026-12-16T13:07:45.527974"
+      "crawled_at": "2026-12-17T07:59:39.327507"
     },
     {
       "name": "hesreallyhim/awesome-claude-code",
@@ -588,8 +588,8 @@
       "link": "https://github.com/hesreallyhim/awesome-claude-code",
       "category": "Development Tooling",
       "source": "github-trending",
-      "stars": 60138,
-      "forks": 5093,
+      "stars": 60186,
+      "forks": 5096,
       "language": "Python",
       "topics": [
         "agent-skills",
@@ -612,9 +612,9 @@
         "coding-assistants",
         "llm"
       ],
-      "pushed_at": "2026-12-16T12:08:08Z",
+      "pushed_at": "2026-12-17T06:10:03Z",
       "trending": true,
-      "crawled_at": "2026-12-16T13:07:47.187961"
+      "crawled_at": "2026-12-17T07:59:40.902825"
     },
     {
       "name": "obsidianmd/obsidian-skills",
@@ -622,8 +622,8 @@
       "link": "https://github.com/obsidianmd/obsidian-skills",
       "category": "Document Parsing",
       "source": "github-trending",
-      "stars": 59014,
-      "forks": 4100,
+      "stars": 59100,
+      "forks": 4104,
       "language": "Shell",
       "topics": [
         "agents",
@@ -649,7 +649,7 @@
       ],
       "pushed_at": "2026-12-14T17:54:00Z",
       "trending": true,
-      "crawled_at": "2026-12-16T13:07:45.527982"
+      "crawled_at": "2026-12-17T07:59:39.327517"
     },
     {
       "name": "CherryHQ/cherry-studio",
@@ -657,8 +657,8 @@
       "link": "https://github.com/CherryHQ/cherry-studio",
       "category": "Development Tooling",
       "source": "github-trending",
-      "stars": 54469,
-      "forks": 5396,
+      "stars": 54496,
+      "forks": 5401,
       "language": "TypeScript",
       "topics": [
         "agent-skills",
@@ -675,9 +675,9 @@
         "ollama",
         "rag"
       ],
-      "pushed_at": "2026-12-16T13:07:08Z",
+      "pushed_at": "2026-12-17T07:59:26Z",
       "trending": true,
-      "crawled_at": "2026-12-16T13:07:47.187972"
+      "crawled_at": "2026-12-17T07:59:40.902838"
     },
     {
       "name": "VoltAgent/awesome-openclaw-skills",
@@ -685,7 +685,7 @@
       "link": "https://github.com/VoltAgent/awesome-openclaw-skills",
       "category": "Development Tooling",
       "source": "github-trending",
-      "stars": 54275,
+      "stars": 54290,
       "forks": 5112,
       "language": "",
       "topics": [
@@ -704,7 +704,7 @@
       ],
       "pushed_at": "2026-12-13T04:05:48Z",
       "trending": true,
-      "crawled_at": "2026-12-16T13:07:47.187989"
+      "crawled_at": "2026-12-17T07:59:40.902857"
     },
     {
       "name": "sickn33/agentic-awesome-skills",
@@ -712,8 +712,8 @@
       "link": "https://github.com/sickn33/agentic-awesome-skills",
       "category": "Development Tooling",
       "source": "github-trending",
-      "stars": 51586,
-      "forks": 7515,
+      "stars": 51636,
+      "forks": 7529,
       "language": "Python",
       "topics": [
         "agent-skills",
@@ -737,9 +737,9 @@
         "mcp",
         "skill-library"
       ],
-      "pushed_at": "2026-12-16T13:00:37Z",
+      "pushed_at": "2026-12-17T06:58:20Z",
       "trending": true,
-      "crawled_at": "2026-12-16T13:07:46.317211"
+      "crawled_at": "2026-12-17T07:59:40.112234"
     },
     {
       "name": "reactive-resume/reactive-resume",
@@ -747,8 +747,8 @@
       "link": "https://github.com/reactive-resume/reactive-resume",
       "category": "Web Design",
       "source": "github-trending",
-      "stars": 46657,
-      "forks": 5035,
+      "stars": 46675,
+      "forks": 5042,
       "language": "TypeScript",
       "topics": [
         "agent-skills",
@@ -762,9 +762,9 @@
         "self-hosted",
         "typescript"
       ],
-      "pushed_at": "2026-12-13T00:46:49Z",
+      "pushed_at": "2026-12-17T06:50:35Z",
       "trending": true,
-      "crawled_at": "2026-12-16T13:07:47.187997"
+      "crawled_at": "2026-12-17T07:59:40.902866"
     },
     {
       "name": "wshobson/agents",
@@ -772,8 +772,8 @@
       "link": "https://github.com/wshobson/agents",
       "category": "Document Parsing",
       "source": "github-trending",
-      "stars": 43798,
-      "forks": 4637,
+      "stars": 43862,
+      "forks": 4639,
       "language": "Python",
       "topics": [
         "agent-skills",
@@ -799,7 +799,7 @@
       ],
       "pushed_at": "2026-12-14T17:34:46Z",
       "trending": true,
-      "crawled_at": "2026-12-16T13:07:45.527989"
+      "crawled_at": "2026-12-17T07:59:39.327525"
     },
     {
       "name": "alchaincyf/nuwa-skill",
@@ -807,8 +807,8 @@
       "link": "https://github.com/alchaincyf/nuwa-skill",
       "category": "Development Tooling",
       "source": "github-trending",
-      "stars": 40577,
-      "forks": 5107,
+      "stars": 40631,
+      "forks": 5113,
       "language": "Python",
       "topics": [
         "agent-skills",
@@ -834,7 +834,7 @@
       ],
       "pushed_at": "2026-12-10T21:48:40Z",
       "trending": true,
-      "crawled_at": "2026-12-16T13:07:45.528006"
+      "crawled_at": "2026-12-17T07:59:39.327545"
     },
     {
       "name": "elementalsouls/Claude-BugHunter",
@@ -842,8 +842,8 @@
       "link": "https://github.com/elementalsouls/Claude-BugHunter",
       "category": "Web Design",
       "source": "github-trending",
-      "stars": 38862,
-      "forks": 3625,
+      "stars": 39062,
+      "forks": 3622,
       "language": "Python",
       "topics": [
         "ai-security",
@@ -863,9 +863,9 @@
         "security-tools",
         "web-security"
       ],
-      "pushed_at": "2026-12-16T04:28:22Z",
+      "pushed_at": "2026-12-17T04:29:10Z",
       "trending": true,
-      "crawled_at": "2026-12-16T13:07:45.528017"
+      "crawled_at": "2026-12-17T07:59:39.327559"
     },
     {
       "name": "VoltAgent/claude-code-skills",
@@ -873,8 +873,8 @@
       "link": "https://github.com/VoltAgent/claude-code-skills",
       "category": "Development Tooling",
       "source": "github-trending",
-      "stars": 38139,
-      "forks": 4496,
+      "stars": 38170,
+      "forks": 4508,
       "language": "",
       "topics": [
         "agent-skills",
@@ -892,7 +892,7 @@
       ],
       "pushed_at": "2026-12-15T13:24:16Z",
       "trending": true,
-      "crawled_at": "2026-12-16T13:07:45.528028"
+      "crawled_at": "2026-12-17T07:59:39.327571"
     },
     {
       "name": "alchaincyf/huashu-design",
@@ -900,7 +900,7 @@
       "link": "https://github.com/alchaincyf/huashu-design",
       "category": "Web Design",
       "source": "github-trending",
-      "stars": 32390,
+      "stars": 32433,
       "forks": 3372,
       "language": "HTML",
       "topics": [
@@ -927,7 +927,7 @@
       ],
       "pushed_at": "2026-12-10T21:48:38Z",
       "trending": true,
-      "crawled_at": "2026-12-16T13:07:45.528042"
+      "crawled_at": "2026-12-17T07:59:39.327602"
     },
     {
       "name": "alirezarezvani/claude-skills",
@@ -935,8 +935,8 @@
       "link": "https://github.com/alirezarezvani/claude-skills",
       "category": "Development Tooling",
       "source": "github-trending",
-      "stars": 31340,
-      "forks": 4275,
+      "stars": 31361,
+      "forks": 4265,
       "language": "Python",
       "topics": [
         "agent-plugins",
@@ -962,7 +962,7 @@
       ],
       "pushed_at": "2026-12-05T05:05:04Z",
       "trending": true,
-      "crawled_at": "2026-12-16T13:07:45.528062"
+      "crawled_at": "2026-12-17T07:59:39.327628"
     },
     {
       "name": "nanocoai/nanoclaw",
@@ -970,8 +970,8 @@
       "link": "https://github.com/nanocoai/nanoclaw",
       "category": "Development Tooling",
       "source": "github-trending",
-      "stars": 31301,
-      "forks": 12556,
+      "stars": 31305,
+      "forks": 12554,
       "language": "TypeScript",
       "topics": [
         "ai-agents",
@@ -985,9 +985,9 @@
         "opencode",
         "self-hosted"
       ],
-      "pushed_at": "2026-12-16T12:25:16Z",
+      "pushed_at": "2026-12-16T18:21:39Z",
       "trending": true,
-      "crawled_at": "2026-12-16T13:07:45.528075"
+      "crawled_at": "2026-12-17T07:59:39.327645"
     },
     {
       "name": "OthmanAdi/planning-with-files",
@@ -995,8 +995,8 @@
       "link": "https://github.com/OthmanAdi/planning-with-files",
       "category": "Document Parsing",
       "source": "github-trending",
-      "stars": 28615,
-      "forks": 2364,
+      "stars": 28632,
+      "forks": 2365,
       "language": "Shell",
       "topics": [
         "agent-skills",
@@ -1020,9 +1020,9 @@
         "planning",
         "session-recovery"
       ],
-      "pushed_at": "2026-12-15T15:24:29Z",
+      "pushed_at": "2026-12-17T04:56:50Z",
       "trending": true,
-      "crawled_at": "2026-12-16T13:07:45.528082"
+      "crawled_at": "2026-12-17T07:59:39.327653"
     },
     {
       "name": "JimLiu/baoyu-skills",
@@ -1030,8 +1030,8 @@
       "link": "https://github.com/JimLiu/baoyu-skills",
       "category": "Development Tooling",
       "source": "github-trending",
-      "stars": 28459,
-      "forks": 3077,
+      "stars": 28480,
+      "forks": 3078,
       "language": "TypeScript",
       "topics": [
         "agent-skills",
@@ -1041,7 +1041,7 @@
       ],
       "pushed_at": "2026-11-20T05:47:41Z",
       "trending": true,
-      "crawled_at": "2026-12-16T13:07:45.528087"
+      "crawled_at": "2026-12-17T07:59:39.327659"
     },
     {
       "name": "Vincentwei1021/video-shotcraft",
@@ -1049,8 +1049,8 @@
       "link": "https://github.com/Vincentwei1021/video-shotcraft",
       "category": "Image Generation",
       "source": "github-trending",
-      "stars": 27383,
-      "forks": 2463,
+      "stars": 27546,
+      "forks": 2480,
       "language": "TypeScript",
       "topics": [
         "agent-skills",
@@ -1070,7 +1070,7 @@
       ],
       "pushed_at": "2026-12-14T07:24:28Z",
       "trending": true,
-      "crawled_at": "2026-12-16T13:07:45.528097"
+      "crawled_at": "2026-12-17T07:59:39.327672"
     },
     {
       "name": "google/elephant-goldfish-model",
@@ -1078,8 +1078,8 @@
       "link": "https://github.com/google/elephant-goldfish-model",
       "category": "Web Design",
       "source": "github-trending",
-      "stars": 27352,
-      "forks": 2044,
+      "stars": 27430,
+      "forks": 2051,
       "language": "Python",
       "topics": [
         "agent-skills",
@@ -1099,9 +1099,9 @@
         "prompt-engineering",
         "spec-driven-development"
       ],
-      "pushed_at": "2026-12-16T04:43:48Z",
+      "pushed_at": "2026-12-16T14:10:54Z",
       "trending": true,
-      "crawled_at": "2026-12-16T13:07:45.528106"
+      "crawled_at": "2026-12-17T07:59:39.327682"
     },
     {
       "name": "titanwings/distilly",
@@ -1109,8 +1109,8 @@
       "link": "https://github.com/titanwings/distilly",
       "category": "Development Tooling",
       "source": "github-trending",
-      "stars": 27196,
-      "forks": 2305,
+      "stars": 27214,
+      "forks": 2307,
       "language": "Python",
       "topics": [
         "agent-skills",
@@ -1135,7 +1135,7 @@
       ],
       "pushed_at": "2026-10-13T05:57:17Z",
       "trending": true,
-      "crawled_at": "2026-12-16T13:07:45.528122"
+      "crawled_at": "2026-12-17T07:59:39.327698"
     },
     {
       "name": "latent-spaces/brag",
@@ -1143,8 +1143,8 @@
       "link": "https://github.com/latent-spaces/brag",
       "category": "Image Generation",
       "source": "github-trending",
-      "stars": 24315,
-      "forks": 1907,
+      "stars": 24365,
+      "forks": 1910,
       "language": "Python",
       "topics": [
         "agent-skills",
@@ -1156,7 +1156,7 @@
       ],
       "pushed_at": "2026-12-16T13:03:15Z",
       "trending": true,
-      "crawled_at": "2026-12-16T13:07:45.528129"
+      "crawled_at": "2026-12-17T07:59:39.327705"
     },
     {
       "name": "teng-lin/notebooklm-py",
@@ -1164,8 +1164,8 @@
       "link": "https://github.com/teng-lin/notebooklm-py",
       "category": "Web Design",
       "source": "github-trending",
-      "stars": 20602,
-      "forks": 2717,
+      "stars": 20607,
+      "forks": 2716,
       "language": "Python",
       "topics": [
         "agentic-skill",
@@ -1185,42 +1185,7 @@
       ],
       "pushed_at": "2026-12-13T22:04:26Z",
       "trending": true,
-      "crawled_at": "2026-12-16T13:07:45.528141"
-    },
-    {
-      "name": "erkamyaman/rust-anything",
-      "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
-      "link": "https://github.com/erkamyaman/rust-anything",
-      "category": "Development Tooling",
-      "source": "github-trending",
-      "stars": 17008,
-      "forks": 1437,
-      "language": "Rust",
-      "topics": [
-        "agent-skills",
-        "claude-code",
-        "cli",
-        "code-migration",
-        "codex",
-        "ffi",
-        "golang",
-        "java",
-        "javascript",
-        "mcp",
-        "migration",
-        "napi",
-        "performance",
-        "porting",
-        "pyo3",
-        "python",
-        "rea",
-        "rewrite",
-        "rust",
-        "typescript"
-      ],
-      "pushed_at": "2026-12-16T13:04:15Z",
-      "trending": true,
-      "crawled_at": "2026-12-16T13:07:47.939544"
+      "crawled_at": "2026-12-17T07:59:39.327720"
     },
     {
       "name": "nidhinjs/prompt-master",
@@ -1228,8 +1193,8 @@
       "link": "https://github.com/nidhinjs/prompt-master",
       "category": "AI Agent Skill",
       "source": "github-trending",
-      "stars": 16965,
-      "forks": 1940,
+      "stars": 16992,
+      "forks": 1939,
       "language": "",
       "topics": [
         "claude-ai",
@@ -1239,7 +1204,7 @@
       ],
       "pushed_at": "2026-12-11T06:36:37Z",
       "trending": true,
-      "crawled_at": "2026-12-16T13:07:45.528149"
+      "crawled_at": "2026-12-17T07:59:39.327729"
     },
     {
       "name": "travisvn/awesome-claude-skills",
@@ -1247,8 +1212,8 @@
       "link": "https://github.com/travisvn/awesome-claude-skills",
       "category": "Image Generation",
       "source": "github-trending",
-      "stars": 16112,
-      "forks": 2301,
+      "stars": 16122,
+      "forks": 2306,
       "language": "",
       "topics": [
         "agentic-coding",
@@ -1265,7 +1230,7 @@
       ],
       "pushed_at": "2026-04-28T19:30:24Z",
       "trending": true,
-      "crawled_at": "2026-12-16T13:07:45.528157"
+      "crawled_at": "2026-12-17T07:59:39.327737"
     },
     {
       "name": "ciembor/agent-rules-books",
@@ -1273,8 +1238,8 @@
       "link": "https://github.com/ciembor/agent-rules-books",
       "category": "Web Design",
       "source": "github-trending",
-      "stars": 3513,
-      "forks": 614,
+      "stars": 3519,
+      "forks": 613,
       "language": "",
       "topics": [
         "agent-rules",
@@ -1299,27 +1264,7 @@
       ],
       "pushed_at": "2026-09-10T11:21:47Z",
       "trending": true,
-      "crawled_at": "2026-12-16T13:07:46.317237"
-    },
-    {
-      "name": "Claude-Guardian/Claude-Guardian",
-      "description": "Claude Guardian is an all-in-one Claude account safety and risk prevention skill.Claude防封实战 It intelligently assesses your device, account history, network environment, and payment options, then provides personalized guidance for local, VPS, or virtual machine setups.",
-      "link": "https://github.com/Claude-Guardian/Claude-Guardian",
-      "category": "Web Design",
-      "source": "github-trending",
-      "stars": 2535,
-      "forks": 283,
-      "language": "Python",
-      "topics": [
-        "agent-skills",
-        "ai-tools",
-        "claude-code",
-        "claude-skills",
-        "codex-skill"
-      ],
-      "pushed_at": "2026-12-16T13:05:23Z",
-      "trending": true,
-      "crawled_at": "2026-12-16T13:07:47.939483"
+      "crawled_at": "2026-12-17T07:59:40.112259"
     },
     {
       "name": "zanwei/design-dna",
@@ -1327,8 +1272,8 @@
       "link": "https://github.com/zanwei/design-dna",
       "category": "Image Generation",
       "source": "github-trending",
-      "stars": 2238,
-      "forks": 127,
+      "stars": 2241,
+      "forks": 126,
       "language": "JavaScript",
       "topics": [
         "agent-skills",
@@ -1344,7 +1289,7 @@
       ],
       "pushed_at": "2026-08-28T01:58:49Z",
       "trending": true,
-      "crawled_at": "2026-12-16T13:07:46.317252"
+      "crawled_at": "2026-12-17T07:59:40.112275"
     },
     {
       "name": "dpearson2699/swift-ios-skills",
@@ -1352,7 +1297,7 @@
       "link": "https://github.com/dpearson2699/swift-ios-skills",
       "category": "Web Design",
       "source": "github-trending",
-      "stars": 1360,
+      "stars": 1362,
       "forks": 71,
       "language": "Python",
       "topics": [
@@ -1379,7 +1324,7 @@
       ],
       "pushed_at": "2026-12-14T20:55:00Z",
       "trending": true,
-      "crawled_at": "2026-12-16T13:07:46.317262"
+      "crawled_at": "2026-12-17T07:59:40.112287"
     },
     {
       "name": "repowise-dev/claude-code-prompts",
@@ -1408,41 +1353,42 @@
       ],
       "pushed_at": "2026-05-11T16:20:18Z",
       "trending": true,
-      "crawled_at": "2026-12-16T13:07:46.317280"
+      "crawled_at": "2026-12-17T07:59:40.112307"
     },
     {
-      "name": "karanb192/awesome-claude-skills",
-      "description": "🎯 The definitive collection of 50+ verified Awesome Claude Skills for Claude Code, Claude.ai, and API. Boost productivity with TDD, debugging, git workflows, document processing, and more. Community-driven, actively maintained.",
-      "link": "https://github.com/karanb192/awesome-claude-skills",
-      "category": "Document Parsing",
+      "name": "nexu-io/opentv",
+      "description": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.",
+      "link": "https://github.com/nexu-io/opentv",
+      "category": "Image Generation",
       "source": "github-trending",
-      "stars": 630,
-      "forks": 853,
-      "language": "",
+      "stars": 701,
+      "forks": 145,
+      "language": "TypeScript",
       "topics": [
         "agent-skills",
-        "ai",
-        "anthropic",
-        "anthropic-claude",
-        "artifical-intelligence",
-        "automation",
-        "awesome",
-        "awesome-list",
-        "claude",
-        "claude-ai",
+        "ai-agents",
+        "ai-video",
         "claude-code",
-        "claude-code-skills",
-        "claude-skills",
-        "debugging",
-        "development-tools",
-        "llm",
-        "productivity",
-        "skills",
-        "tdd"
+        "codex",
+        "deepseek",
+        "deepseek-harness",
+        "dramabox",
+        "dsh",
+        "dsh-plugin",
+        "ffmpeg",
+        "higgsfield-alternative",
+        "libtv-alternative",
+        "local-first",
+        "mcp",
+        "minimax",
+        "motion-comic",
+        "reelshort",
+        "short-drama",
+        "video-generation"
       ],
-      "pushed_at": "2026-12-16T13:06:51Z",
+      "pushed_at": "2026-12-17T07:59:23Z",
       "trending": true,
-      "crawled_at": "2026-12-16T13:07:47.939398"
+      "crawled_at": "2026-12-17T07:59:41.827813"
     },
     {
       "name": "ayi-ai/nie-grassroots-logic",
@@ -1462,7 +1408,7 @@
       ],
       "pushed_at": "2026-08-10T13:45:22Z",
       "trending": true,
-      "crawled_at": "2026-12-16T13:07:46.317290"
+      "crawled_at": "2026-12-17T07:59:40.112318"
     },
     {
       "name": "guiguiyan930-source/game-ui-design-workflow",
@@ -1471,7 +1417,7 @@
       "category": "Web Design",
       "source": "github-trending",
       "stars": 544,
-      "forks": 81,
+      "forks": 82,
       "language": "Python",
       "topics": [
         "ai-workflow",
@@ -1484,7 +1430,7 @@
       ],
       "pushed_at": "2026-08-05T02:53:33Z",
       "trending": true,
-      "crawled_at": "2026-12-16T13:07:46.317302"
+      "crawled_at": "2026-12-17T07:59:40.112329"
     },
     {
       "name": "mxyhi/ok-skills",
@@ -1515,7 +1461,7 @@
       ],
       "pushed_at": "2026-12-15T05:50:12Z",
       "trending": true,
-      "crawled_at": "2026-12-16T13:07:46.317314"
+      "crawled_at": "2026-12-17T07:59:40.112345"
     },
     {
       "name": "jabrena/plinth",
@@ -1547,9 +1493,9 @@
         "github-copilot-skills",
         "java"
       ],
-      "pushed_at": "2026-12-16T12:21:36Z",
+      "pushed_at": "2026-12-17T05:07:32Z",
       "trending": true,
-      "crawled_at": "2026-12-16T13:07:46.317325"
+      "crawled_at": "2026-12-17T07:59:40.112358"
     },
     {
       "name": "testdino-hq/playwright-skill",
@@ -1577,7 +1523,7 @@
       ],
       "pushed_at": "2026-12-14T20:00:49Z",
       "trending": true,
-      "crawled_at": "2026-12-16T13:07:46.317334"
+      "crawled_at": "2026-12-17T07:59:40.112368"
     },
     {
       "name": "arvindrk/extract-design-system",
@@ -1585,8 +1531,8 @@
       "link": "https://github.com/arvindrk/extract-design-system",
       "category": "Web Design",
       "source": "github-trending",
-      "stars": 399,
-      "forks": 37,
+      "stars": 403,
+      "forks": 38,
       "language": "TypeScript",
       "topics": [
         "agent-skills",
@@ -1612,7 +1558,7 @@
       ],
       "pushed_at": "2026-09-05T00:23:05Z",
       "trending": true,
-      "crawled_at": "2026-12-16T13:07:46.317344"
+      "crawled_at": "2026-12-17T07:59:40.112383"
     },
     {
       "name": "griddynamics/rosetta",
@@ -1647,7 +1593,7 @@
       ],
       "pushed_at": "2026-12-16T10:06:53Z",
       "trending": true,
-      "crawled_at": "2026-12-16T13:07:46.317359"
+      "crawled_at": "2026-12-17T07:59:40.112400"
     },
     {
       "name": "MarcoNasi/AI-Skills",
@@ -1675,7 +1621,7 @@
       ],
       "pushed_at": "2026-09-25T06:19:08Z",
       "trending": true,
-      "crawled_at": "2026-12-16T13:07:46.317368"
+      "crawled_at": "2026-12-17T07:59:40.112411"
     },
     {
       "name": "seb1n/awesome-ai-agent-skills",
@@ -1710,7 +1656,7 @@
       ],
       "pushed_at": "2026-08-09T22:29:16Z",
       "trending": true,
-      "crawled_at": "2026-12-16T13:07:46.317384"
+      "crawled_at": "2026-12-17T07:59:40.112428"
     },
     {
       "name": "dembrandt/dembrandt-skills",
@@ -1718,7 +1664,7 @@
       "link": "https://github.com/dembrandt/dembrandt-skills",
       "category": "Web Design",
       "source": "github-trending",
-      "stars": 262,
+      "stars": 264,
       "forks": 31,
       "language": "JavaScript",
       "topics": [
@@ -1744,7 +1690,7 @@
       ],
       "pushed_at": "2026-12-15T20:23:21Z",
       "trending": true,
-      "crawled_at": "2026-12-16T13:07:46.317392"
+      "crawled_at": "2026-12-17T07:59:40.112438"
     },
     {
       "name": "hqhq1025/skill-optimizer",
@@ -1778,7 +1724,7 @@
       ],
       "pushed_at": "2026-05-14T07:25:31Z",
       "trending": true,
-      "crawled_at": "2026-12-16T13:07:46.317403"
+      "crawled_at": "2026-12-17T07:59:40.112452"
     },
     {
       "name": "meshy-dev/meshy-3d-agent",
@@ -1786,7 +1732,7 @@
       "link": "https://github.com/meshy-dev/meshy-3d-agent",
       "category": "Image Generation",
       "source": "github-trending",
-      "stars": 161,
+      "stars": 167,
       "forks": 38,
       "language": "JavaScript",
       "topics": [
@@ -1801,9 +1747,9 @@
         "skill-md",
         "text-to-3d"
       ],
-      "pushed_at": "2026-12-16T10:40:00Z",
+      "pushed_at": "2026-12-17T05:13:42Z",
       "trending": true,
-      "crawled_at": "2026-12-16T13:07:46.317407"
+      "crawled_at": "2026-12-17T07:59:40.112459"
     },
     {
       "name": "erfnzdeh/arvancloud-agent-skill",
@@ -1833,7 +1779,7 @@
       ],
       "pushed_at": "2026-09-28T13:35:13Z",
       "trending": true,
-      "crawled_at": "2026-12-16T13:07:46.317417"
+      "crawled_at": "2026-12-17T07:59:40.112470"
     },
     {
       "name": "lintsinghua/paint-mv-skills",
@@ -1864,7 +1810,7 @@
       ],
       "pushed_at": "2026-09-29T08:30:01Z",
       "trending": true,
-      "crawled_at": "2026-12-16T13:07:46.317423"
+      "crawled_at": "2026-12-17T07:59:40.112478"
     },
     {
       "name": "UseOSINT/Skills",
@@ -1899,7 +1845,7 @@
       ],
       "pushed_at": "2026-08-03T00:38:10Z",
       "trending": true,
-      "crawled_at": "2026-12-16T13:07:46.317438"
+      "crawled_at": "2026-12-17T07:59:40.112495"
     },
     {
       "name": "xuliang2024/video_skills",
@@ -1924,7 +1870,7 @@
       ],
       "pushed_at": "2026-02-23T03:03:40Z",
       "trending": true,
-      "crawled_at": "2026-12-16T13:07:46.317445"
+      "crawled_at": "2026-12-17T07:59:40.112503"
     },
     {
       "name": "Desko77/cursor-1c-skills",
@@ -1953,7 +1899,7 @@
       ],
       "pushed_at": "2026-12-03T21:26:15Z",
       "trending": true,
-      "crawled_at": "2026-12-16T13:07:46.317457"
+      "crawled_at": "2026-12-17T07:59:40.112517"
     },
     {
       "name": "jin-s13/ai-research-writing-skill",
@@ -1982,215 +1928,259 @@
       ],
       "pushed_at": "2026-10-18T18:26:20Z",
       "trending": true,
-      "crawled_at": "2026-12-16T13:07:46.317473"
+      "crawled_at": "2026-12-17T07:59:40.112534"
     },
     {
-      "name": "nexu-io/opendesign-tv",
-      "description": "🎬 Open-source Higgsfield & LibTV alternative — full-stack AI director studio to ship 1M-view & $100K short dramas at 1/10 cost. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Make one short drama, localize & monetize globally on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.",
-      "link": "https://github.com/nexu-io/opendesign-tv",
-      "category": "Image Generation",
+      "name": "matrix7095/owlgate",
+      "description": "Plan review, pre-push code review and overnight delegation for coding agents in Orca, keeping self-improving agents within project scope. Routes reviews across Codex, Claude Code and Antigravity. 方案审核、代码审查、智能托管与方向守护。",
+      "link": "https://github.com/matrix7095/owlgate",
+      "category": "Development Tooling",
       "source": "github-trending",
-      "stars": 16,
+      "stars": 17,
       "forks": 0,
       "language": "TypeScript",
       "topics": [
         "agent-skills",
         "ai-agents",
-        "ai-video",
-        "claude-code",
-        "codex",
-        "deepseek",
-        "deepseek-harness",
-        "dramabox",
-        "dsh",
-        "dsh-plugin",
-        "ffmpeg",
-        "higgsfield-alternative",
-        "libtv-alternative",
-        "local-first",
-        "mcp",
-        "minimax",
-        "motion-comic",
-        "reelshort",
-        "short-drama",
-        "video-generation"
-      ],
-      "pushed_at": "2026-12-16T13:05:46Z",
-      "trending": true,
-      "crawled_at": "2026-12-16T13:07:47.939461"
-    },
-    {
-      "name": "MohamedFekryyy/pintaste",
-      "description": "Your Pinterest boards already know your taste. Pintaste hands it to your coding agent. No API key.",
-      "link": "https://github.com/MohamedFekryyy/pintaste",
-      "category": "Web Design",
-      "source": "github-trending",
-      "stars": 13,
-      "forks": 3,
-      "language": "TypeScript",
-      "topics": [
-        "agent-skills",
-        "ai-agents",
-        "claude-code",
-        "cli",
-        "cursor",
-        "design-systems",
-        "design-tokens",
-        "devtools",
-        "extract-taste",
-        "mcp",
-        "mcp-server",
-        "model-context-protocol",
-        "moodboard",
-        "oklch",
-        "pinterest",
-        "pinterest-mcp",
-        "tailwind",
+        "code-review",
+        "coding-agents",
+        "git-hooks",
+        "multi-agent",
+        "orca",
+        "orca-plugin",
+        "plan-review",
+        "pre-push",
+        "project-scope",
         "typescript"
       ],
-      "pushed_at": "2026-12-16T13:05:11Z",
+      "pushed_at": "2026-12-17T07:58:38Z",
       "trending": true,
-      "crawled_at": "2026-12-16T13:07:47.939529"
+      "crawled_at": "2026-12-17T07:59:41.827832"
     },
     {
-      "name": "firstpromoter/skills",
-      "description": "Official FirstPromoter agent skills: integrate affiliate tracking, run your program and review fraud from Claude, Codex, Cursor and more.",
-      "link": "https://github.com/firstpromoter/skills",
-      "category": "Image Generation",
-      "source": "github-trending",
-      "stars": 9,
-      "forks": 0,
-      "language": "",
-      "topics": [
-        "affiliate-marketing",
-        "agent-skills",
-        "ai-agents",
-        "claude-code",
-        "codex",
-        "cursor",
-        "firstpromoter",
-        "mcp",
-        "mcp-server",
-        "partner-program",
-        "referral-program",
-        "stripe"
-      ],
-      "pushed_at": "2026-12-16T13:07:22Z",
-      "trending": true,
-      "crawled_at": "2026-12-16T13:07:47.939413"
-    },
-    {
-      "name": "samuhs/mad-science",
-      "description": "Hypothesis-driven data science & ML experiment skills for Claude Code, Codex, Copilot, Cursor and Gemini CLI",
-      "link": "https://github.com/samuhs/mad-science",
+      "name": "plugmcp-ai/awesome-mcp-servers",
+      "description": "Best MCP servers for Cursor, Claude, and VS Code — official and remote called out. Curated from PlugMCP.",
+      "link": "https://github.com/plugmcp-ai/awesome-mcp-servers",
       "category": "Development Tooling",
       "source": "github-trending",
       "stars": 4,
+      "forks": 28,
+      "language": "",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "awesome-list",
+        "claude",
+        "cursor",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "plugmcp"
+      ],
+      "pushed_at": "2026-12-17T07:57:46Z",
+      "trending": true,
+      "crawled_at": "2026-12-17T07:59:41.827896"
+    },
+    {
+      "name": "vibeview/skills",
+      "description": "Agent skills and MCP server for driving live iOS, Android, Apple TV, Android TV and Roku devices in the cloud with VibeView",
+      "link": "https://github.com/vibeview/skills",
+      "category": "Development Tooling",
+      "source": "github-trending",
+      "stars": 4,
+      "forks": 0,
+      "language": "",
+      "topics": [
+        "agent-skills",
+        "android-emulator",
+        "android-tv",
+        "apple-tv",
+        "claude-code",
+        "codex",
+        "coding-agents",
+        "cursor",
+        "expo",
+        "ios-simulator",
+        "mcp",
+        "mobile-testing",
+        "react-native",
+        "roku",
+        "tvos"
+      ],
+      "pushed_at": "2026-12-17T07:56:52Z",
+      "trending": true,
+      "crawled_at": "2026-12-17T07:59:41.827921"
+    },
+    {
+      "name": "shizhen-yi/ai-pm-skill",
+      "description": "A Codex Skill for product decisions. Compare eight cases, from missing owners to overstated AI gains. 中英案例、实测回答和项目内安装。",
+      "link": "https://github.com/shizhen-yi/ai-pm-skill",
+      "category": "Development Tooling",
+      "source": "github-trending",
+      "stars": 2,
+      "forks": 0,
+      "language": "Python",
+      "topics": [
+        "agent-skills",
+        "ai-evaluation",
+        "codex",
+        "product-management",
+        "python"
+      ],
+      "pushed_at": "2026-12-17T07:57:58Z",
+      "trending": true,
+      "crawled_at": "2026-12-17T07:59:41.827866"
+    },
+    {
+      "name": "TeeVee98/Synapse-Hub",
+      "description": "Nền tảng QA Agentic với 51 kỹ năng kiểm thử, 7 quy trình AI, MCP Server và 11 cổng DoD cho Manual QA, Playwright, Pytest, Cypress, Katalon & Appium.",
+      "link": "https://github.com/TeeVee98/Synapse-Hub",
+      "category": "Development Tooling",
+      "source": "github-trending",
+      "stars": 2,
       "forks": 0,
       "language": "Python",
       "topics": [
         "agent-skills",
         "ai-agents",
-        "claude-code",
-        "claude-code-plugin",
-        "claude-skills",
-        "codex",
-        "cursor",
-        "data-science",
-        "experiment-tracking",
-        "gemini-cli",
-        "github-copilot",
-        "hypothesis-testing",
-        "jupyter",
-        "jupyter-notebook",
-        "machine-learning",
-        "mlops",
-        "reproducibility",
-        "research",
-        "scientific-method",
-        "skills"
+        "cypress",
+        "mcp-server",
+        "mutation-testing",
+        "playwright",
+        "pytest",
+        "qa-automation",
+        "quality-gates",
+        "software-testing",
+        "test-automation",
+        "testing"
       ],
-      "pushed_at": "2026-12-16T13:07:09Z",
+      "pushed_at": "2026-12-17T07:56:40Z",
       "trending": true,
-      "crawled_at": "2026-12-16T13:07:47.939372"
+      "crawled_at": "2026-12-17T07:59:41.827958"
     },
     {
-      "name": "synthixx/motion-graphics-master-skill",
-      "description": "AI video agent skill (Claude Code, Codex, Gemini CLI, Cursor): script to motion graphics, Remotion explainers, Shorts/Reels/TikTok, storymotion voice reels",
-      "link": "https://github.com/synthixx/motion-graphics-master-skill",
-      "category": "Image Generation",
+      "name": "zrack/security-audit-skill",
+      "description": "Evidence-backed security review skill for Claude Code and OpenAI Codex. Portable instructions, clear findings, and honest coverage limits.",
+      "link": "https://github.com/zrack/security-audit-skill",
+      "category": "Development Tooling",
       "source": "github-trending",
-      "stars": 4,
-      "forks": 0,
-      "language": "TypeScript",
-      "topics": [
-        "agent-skills",
-        "ai-video",
-        "claude-code",
-        "claude-skills",
-        "motion-graphics",
-        "reels",
-        "remotion",
-        "shorts",
-        "storytelling",
-        "video-generation"
-      ],
-      "pushed_at": "2026-12-16T13:07:45Z",
-      "trending": true,
-      "crawled_at": "2026-12-16T13:07:47.939468"
-    },
-    {
-      "name": "IQZZ020501/NexaFlow",
-      "description": "开源、可自托管的 AI Agent 与工作流平台，集成知识库 RAG、MCP、技能、对话文件处理与定时 / Webhook 自动化，支持多工作空间协作与 API 发布。",
-      "link": "https://github.com/IQZZ020501/NexaFlow",
-      "category": "Web Design",
-      "source": "github-trending",
-      "stars": 3,
+      "stars": 1,
       "forks": 1,
       "language": "Python",
       "topics": [
         "agent-skills",
-        "ai-agents",
-        "celery",
-        "docker",
-        "fastapi",
-        "knowledge-base",
-        "llm",
-        "mcp",
-        "nextjs",
-        "postgresql",
-        "qdrant",
-        "rag",
-        "react",
-        "self-hosted",
-        "shadcn-ui",
-        "tailwindcss",
-        "typescript",
-        "workflow-automation"
+        "ai-security",
+        "claude-code",
+        "codex",
+        "developer-tools",
+        "security-audit",
+        "security-review"
       ],
-      "pushed_at": "2026-12-16T13:03:55Z",
+      "pushed_at": "2026-12-17T07:56:47Z",
       "trending": true,
-      "crawled_at": "2026-12-16T13:07:47.939566"
+      "crawled_at": "2026-12-17T07:59:41.827932"
     },
     {
-      "name": "tiana9888/zhizhen-gzh-writer",
-      "description": "医疗科技B端公众号写作Skill：疑问句开篇、骨架与模块组合、编号重组、证据检查。个人发布，非企业官方。",
-      "link": "https://github.com/tiana9888/zhizhen-gzh-writer",
-      "category": "Development Tooling",
+      "name": "kamalyoussef84-droid/codex-claude-brief-review",
+      "description": "Claude and Codex automatically exchange replies and challenge each other’s answers. Review PDFs, drawings, CSVs and briefs, then trace each finding to the evidence. Install as a skill or run the CLI.",
+      "link": "https://github.com/kamalyoussef84-droid/codex-claude-brief-review",
+      "category": "Document Parsing",
+      "source": "github-trending",
+      "stars": 1,
+      "forks": 0,
+      "language": "JavaScript",
+      "topics": [
+        "agent-skills",
+        "claude-code",
+        "claude-code-skill",
+        "cli",
+        "codex",
+        "codex-skill",
+        "document-review",
+        "engineering-drawings",
+        "evidence",
+        "multi-agent",
+        "nodejs",
+        "pdf",
+        "python"
+      ],
+      "pushed_at": "2026-12-17T07:57:49Z",
+      "trending": true,
+      "crawled_at": "2026-12-17T07:59:41.827884"
+    },
+    {
+      "name": "khadinakbarlabs/citebase",
+      "description": "Citebase: AI SEO and AI visibility MCP server for ChatGPT, Claude, Cursor and Codex. Site checks, AI answer tracking, keyword research and outreach plans.",
+      "link": "https://github.com/khadinakbarlabs/citebase",
+      "category": "Document Parsing",
+      "source": "github-trending",
+      "stars": 1,
+      "forks": 0,
+      "language": "Python",
+      "topics": [
+        "aeo",
+        "agent-skills",
+        "ai-citations",
+        "ai-seo",
+        "answer-engine-optimization",
+        "apify",
+        "claude-code",
+        "claude-code-plugin",
+        "digital-pr",
+        "generative-engine-optimization",
+        "geo",
+        "get-cited-by-ai",
+        "link-building",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol"
+      ],
+      "pushed_at": "2026-12-17T07:56:31Z",
+      "trending": true,
+      "crawled_at": "2026-12-17T07:59:41.827965"
+    },
+    {
+      "name": "geekflare/geekflare-skills",
+      "description": "Geekflare Skills",
+      "link": "https://github.com/geekflare/geekflare-skills",
+      "category": "Web Design",
       "source": "github-trending",
       "stars": 1,
       "forks": 0,
       "language": "",
       "topics": [
         "agent-skills",
-        "chinese-writing",
-        "content-writing",
-        "healthcare",
-        "workbuddy"
+        "gemini-cli-extension",
+        "mcp",
+        "web-scraping",
+        "web-search"
       ],
-      "pushed_at": "2026-12-16T13:06:24Z",
+      "pushed_at": "2026-12-17T07:57:31Z",
       "trending": true,
-      "crawled_at": "2026-12-16T13:07:47.939426"
+      "crawled_at": "2026-12-17T07:59:41.827903"
+    },
+    {
+      "name": "PDBen-Auto/PDBen-Auto",
+      "description": "PDBen-Auto Agent Skills for evidence-driven product research, VOC intelligence, design-patent risk, supplier feasibility, and Go/No-Go decisions.",
+      "link": "https://github.com/PDBen-Auto/PDBen-Auto",
+      "category": "Web Design",
+      "source": "github-trending",
+      "stars": 1,
+      "forks": 0,
+      "language": "",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "codex-skill",
+        "cross-border-ecommerce",
+        "product-management",
+        "product-research",
+        "product-validation",
+        "voice-of-customer"
+      ],
+      "pushed_at": "2026-12-17T07:57:57Z",
+      "trending": true,
+      "crawled_at": "2026-12-17T07:59:41.827876"
     },
     {
       "name": "anthropics/brand-guidelines",
@@ -2337,9 +2327,35 @@
       "crawled_at": "2026-02-02T17:07:33.814751"
     },
     {
-      "name": "hguler-bit/indie-game-balance-launch-pack",
-      "description": "Find balance problems, flat game feel and launch-day bugs before your players do. 3 agent skills. Showcase repo.",
-      "link": "https://github.com/hguler-bit/indie-game-balance-launch-pack",
+      "name": "gregodouglas/explainer-scenes-skill",
+      "description": "Agent Skill: animated technical diagrams as looping GIFs, PNG, SVG and HTML, with a layout checker. Any harness, no npm install.",
+      "link": "https://github.com/gregodouglas/explainer-scenes-skill",
+      "category": "Development Tooling",
+      "source": "github-trending",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "topics": [
+        "agent-skill",
+        "agent-skills",
+        "animated-diagrams",
+        "animation",
+        "claude-code",
+        "codex",
+        "diagrams",
+        "gif",
+        "llm-tools",
+        "svg",
+        "technical-diagrams"
+      ],
+      "pushed_at": "2026-12-17T07:58:21Z",
+      "trending": true,
+      "crawled_at": "2026-12-17T07:59:41.827976"
+    },
+    {
+      "name": "Minineo-AI/minineo-skills",
+      "description": "Free agent skills for AI search, SEO and GEO: AI crawler checks, GEO page audits, llms.txt, schema markup, AI visibility audits and content refreshes.",
+      "link": "https://github.com/Minineo-AI/minineo-skills",
       "category": "Development Tooling",
       "source": "github-trending",
       "stars": 0,
@@ -2347,41 +2363,21 @@
       "language": "",
       "topics": [
         "agent-skills",
-        "claude-code",
-        "game-development",
-        "gamedev",
-        "indie-game",
-        "steam"
+        "ai-search",
+        "claude-code-plugin",
+        "geo",
+        "llms-txt",
+        "mcp",
+        "seo"
       ],
-      "pushed_at": "2026-12-16T13:07:00Z",
+      "pushed_at": "2026-12-17T07:59:01Z",
       "trending": true,
-      "crawled_at": "2026-12-16T13:07:47.939383"
+      "crawled_at": "2026-12-17T07:59:41.827794"
     },
     {
-      "name": "hguler-bit/steam-store-tag-optimizer",
-      "description": "Free agent skill: why is nobody wishlisting your game? Audits Steam tags, short description and store copy, with file and line.",
-      "link": "https://github.com/hguler-bit/steam-store-tag-optimizer",
-      "category": "Development Tooling",
-      "source": "github-trending",
-      "stars": 0,
-      "forks": 0,
-      "language": "Python",
-      "topics": [
-        "agent-skills",
-        "claude-code",
-        "game-development",
-        "gamedev",
-        "indie-game",
-        "steam"
-      ],
-      "pushed_at": "2026-12-16T13:06:50Z",
-      "trending": true,
-      "crawled_at": "2026-12-16T13:07:47.939407"
-    },
-    {
-      "name": "makhdanramadhan-ui/lynx-agentic-setup",
-      "description": "One agent setup for Claude Code, Codex, Gemini CLI, Antigravity, OpenCode, Cursor, Qwen Code, and Oh My Pi: shared rules, role subagents, cross-harness dispatch, ECC memory, MCP tools, and 300+ skills",
-      "link": "https://github.com/makhdanramadhan-ui/lynx-agentic-setup",
+      "name": "pact0-ai/skills",
+      "description": "Test how an AI reads an MCP tool result before you ship. Or ask for a free second opinion on your public demo or README. Works with Claude Code, Codex and GitHub Copilot CLI.",
+      "link": "https://github.com/pact0-ai/skills",
       "category": "Development Tooling",
       "source": "github-trending",
       "stars": 0,
@@ -2390,63 +2386,41 @@
       "topics": [
         "agent-skills",
         "ai-agents",
-        "antigravity",
         "claude-code",
-        "codex",
-        "cursor",
-        "gemini-cli",
-        "llm",
-        "mcp",
-        "multi-agent",
-        "opencode",
-        "orchestration"
-      ],
-      "pushed_at": "2026-12-16T13:03:49Z",
-      "trending": true,
-      "crawled_at": "2026-12-16T13:07:47.939554"
-    },
-    {
-      "name": "MostafaTabiefar/sql-server-query-store-tuning",
-      "description": "Find and fix slow SQL Server procedures and queries with Query Store and execution plans: output-identical rewrites, validation and rollback. Works by hand or with Claude Code, Codex and ChatGPT.",
-      "link": "https://github.com/MostafaTabiefar/sql-server-query-store-tuning",
-      "category": "Development Tooling",
-      "source": "github-trending",
-      "stars": 0,
-      "forks": 0,
-      "language": "TSQL",
-      "topics": [
-        "agent-skills",
-        "claude-code",
-        "codex",
-        "execution-plan",
-        "performance-tuning",
-        "query-store",
-        "sql-server",
-        "t-sql"
-      ],
-      "pushed_at": "2026-12-16T13:04:57Z",
-      "trending": true,
-      "crawled_at": "2026-12-16T13:07:47.939521"
-    },
-    {
-      "name": "syncdate/syncdate-plugins",
-      "description": "SYNCDATE for AI assistants: MCP server config and agent skills for Claude, ChatGPT/Codex, Cursor and Gemini",
-      "link": "https://github.com/syncdate/syncdate-plugins",
-      "category": "Development Tooling",
-      "source": "github-trending",
-      "stars": 0,
-      "forks": 0,
-      "language": "",
-      "topics": [
-        "agent-skills",
-        "calendar",
         "claude-code-plugin",
-        "gemini-cli-extension",
-        "mcp"
+        "codex",
+        "codex-plugin",
+        "copilot-cli",
+        "copilot-plugin",
+        "github-copilot",
+        "mcp-testing",
+        "model-context-protocol",
+        "user-testing"
       ],
-      "pushed_at": "2026-12-16T13:05:12Z",
+      "pushed_at": "2026-12-17T07:56:00Z",
       "trending": true,
-      "crawled_at": "2026-12-16T13:07:47.939491"
+      "crawled_at": "2026-12-17T07:59:41.827944"
+    },
+    {
+      "name": "PDBen-Auto/PDBen-Auto.github.io",
+      "description": "PDBen-Auto public hub for evidence-driven Agent Skills across e-commerce, product research, VOC, patents, and automotive workflows.",
+      "link": "https://github.com/PDBen-Auto/PDBen-Auto.github.io",
+      "category": "Development Tooling",
+      "source": "github-trending",
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "automotive",
+        "codex-skill",
+        "cross-border-ecommerce",
+        "product-research"
+      ],
+      "pushed_at": "2026-12-17T07:58:09Z",
+      "trending": true,
+      "crawled_at": "2026-12-17T07:59:41.827845"
     },
     {
       "name": "alinaqi/claude-bootstrap",
@@ -2785,9 +2759,9 @@
       "crawled_at": "2026-02-02T17:07:33.814751"
     },
     {
-      "name": "prairiewriter/api-changelog-skill",
-      "description": "An Agent Skill that drafts API changelogs from two versions of an OpenAPI spec, with evals in Claude Code and Codex CLI.",
-      "link": "https://github.com/prairiewriter/api-changelog-skill",
+      "name": "oysana/lam-stack",
+      "description": "Deterministic control runtime for AI coding agents — 7 gated seams, mechanical quality floor, 13 skills, raw evals published. MIT, v0.1.0.",
+      "link": "https://github.com/oysana/lam-stack",
       "category": "Document Parsing",
       "source": "github-trending",
       "stars": 0,
@@ -2795,75 +2769,91 @@
       "language": "Python",
       "topics": [
         "agent-skills",
-        "api-documentation",
-        "changelog",
-        "claude-code",
-        "openapi",
-        "technical-writing"
-      ],
-      "pushed_at": "2026-12-16T13:06:19Z",
-      "trending": true,
-      "crawled_at": "2026-12-16T13:07:47.939578"
-    },
-    {
-      "name": "tooljethub/seo-aeo-geo-agent-skills",
-      "description": "Free SEO AEO GEO agent skills for Muse, GPT, Gemini and Claude: keyword research, article writing, internal linking, schema and WordPress automation.",
-      "link": "https://github.com/tooljethub/seo-aeo-geo-agent-skills",
-      "category": "Document Parsing",
-      "source": "github-trending",
-      "stars": 0,
-      "forks": 0,
-      "language": "PHP",
-      "topics": [
-        "aeo",
-        "agent-skills",
+        "agentic-ai",
+        "agents",
         "ai-agents",
-        "automation",
-        "geo",
-        "internal-linking",
-        "keyword-research",
-        "mcp",
-        "seo",
-        "wordpress"
+        "ai-coding-agent",
+        "claude-code",
+        "claude-skills",
+        "cli",
+        "codex",
+        "context-engineering",
+        "deterministic-workflow",
+        "developer-tools",
+        "llm",
+        "markdown",
+        "opencode",
+        "plugin",
+        "prompt-engineering",
+        "quality-gates",
+        "software-engineering",
+        "test-driven-development"
       ],
-      "pushed_at": "2026-12-16T13:04:51Z",
+      "pushed_at": "2026-12-17T07:58:02Z",
       "trending": true,
-      "crawled_at": "2026-12-16T13:07:47.939533"
+      "crawled_at": "2026-12-17T07:59:41.827855"
     },
     {
-      "name": "gilebehnam/whalyom",
-      "description": "Open-source AI marketing department for Claude Code and Codex: 536 agents for SEO, content, ads, email, CRM and lead generation. Nothing ships without your yes.",
-      "link": "https://github.com/gilebehnam/whalyom",
+      "name": "dolmeda-DBM/bioskills",
+      "description": "A catalogue of agent skills for biomedical research.",
+      "link": "https://github.com/dolmeda-DBM/bioskills",
       "category": "Image Generation",
       "source": "github-trending",
       "stars": 0,
-      "forks": 1,
-      "language": "JavaScript",
+      "forks": 0,
+      "language": "Python",
       "topics": [
         "agent-skills",
-        "ai-agents",
-        "ai-marketing",
-        "ai-seo",
-        "anthropic",
-        "claude",
-        "claude-code",
-        "codex",
-        "content-marketing",
-        "crm",
-        "growth-marketing",
-        "lead-generation",
-        "marketing",
-        "marketing-agents",
-        "marketing-automation",
-        "mcp",
-        "open-source",
-        "seo",
-        "seo-tools",
-        "whalya"
+        "bioinformatics",
+        "biomedical-research",
+        "computational-biology",
+        "image-analysis",
+        "literature-search",
+        "microscopy",
+        "nextflow",
+        "nf-core",
+        "proteomics",
+        "reproducible-research",
+        "rna-seq",
+        "scientific-writing",
+        "single-cell"
       ],
-      "pushed_at": "2026-12-16T13:06:09Z",
+      "pushed_at": "2026-12-17T07:54:52Z",
       "trending": true,
-      "crawled_at": "2026-12-16T13:07:47.939446"
+      "crawled_at": "2026-12-17T07:59:41.827995"
+    },
+    {
+      "name": "guaikei/tt-diagnosis",
+      "description": "TikTok账号诊断数据：博主作品 / 作品表现 / 评论反馈 / 对标账号，公开数据只读，输出多语言结构化 JSON (TikTok account diagnosis data: author posts, post metrics, comments, benchmark accounts)",
+      "link": "https://github.com/guaikei/tt-diagnosis",
+      "category": "Image Generation",
+      "source": "github-trending",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "topics": [
+        "account",
+        "agent-skills",
+        "ai-skills",
+        "analytics",
+        "claude-code-skills",
+        "claude-skills",
+        "codex-skills",
+        "cursor-skills",
+        "diagnosis",
+        "openclaw-skill",
+        "openclaw-skills",
+        "qoder-skill",
+        "tiktok",
+        "trae-skill",
+        "trae-work-skill",
+        "video",
+        "workbuddy-skill",
+        "workbuddy-skills"
+      ],
+      "pushed_at": "2026-12-17T07:59:10Z",
+      "trending": true,
+      "crawled_at": "2026-12-17T07:59:41.827782"
     },
     {
       "name": "ComposioHQ/competitive-ads-extractor",
@@ -3778,102 +3768,72 @@
       "crawled_at": "2026-02-02T17:07:33.816746"
     },
     {
-      "name": "ai4icer/deepseek-search-skill",
-      "description": "Zero-dependency DeepSeek Search API client and agent skill for Chinese-language web search, with spend gate and privacy guardrails.",
-      "link": "https://github.com/ai4icer/deepseek-search-skill",
+      "name": "AshwinSathian/loupe",
+      "description": "Evidence-graded design review for coding agents: measures contrast, keyboard focus and reflow, then judges against WCAG, Apple's HIG on Apple platforms, Modern Web Guidance on the web, UX research and color science. Skill for Claude Code, Codex, Cursor and Gemini CLI, plus a CI CLI.",
+      "link": "https://github.com/AshwinSathian/loupe",
       "category": "Web Design",
       "source": "github-trending",
       "stars": 0,
       "forks": 0,
-      "language": "Python",
+      "language": "JavaScript",
       "topics": [
-        "agent-skill",
+        "accessibility",
         "agent-skills",
-        "ai-agent",
-        "chinese",
-        "chinese-search",
-        "deepseek",
-        "python",
-        "web-search",
-        "zero-dependency"
-      ],
-      "pushed_at": "2026-12-16T13:07:37Z",
-      "trending": true,
-      "crawled_at": "2026-12-16T13:07:47.939344"
-    },
-    {
-      "name": "gilebehnam/whalory",
-      "description": "AI copywriting for the assistant you already use (Claude, Codex, Cursor, Copilot, Gemini, any chat): brand voice profiles, English and Persian (Farsi) copy, local linters.",
-      "link": "https://github.com/gilebehnam/whalory",
-      "category": "Web Design",
-      "source": "github-trending",
-      "stars": 0,
-      "forks": 0,
-      "language": "Python",
-      "topics": [
-        "agent-skills",
-        "ai-writing",
-        "brand-voice",
+        "ai-slop",
+        "anthropic",
+        "claude",
         "claude-code",
         "claude-code-plugin",
+        "claude-skill",
         "codex",
-        "copywriting",
+        "color",
         "cursor",
-        "farsi",
+        "design-review",
+        "design-systems",
         "gemini-cli",
-        "github-copilot",
-        "linter",
-        "mcp",
-        "mcp-server",
-        "persian",
-        "rtl",
-        "transcreation",
-        "ux-writing",
-        "whalya",
-        "writing"
+        "gemini-cli-extension",
+        "human-interface-guidelines",
+        "swiftui",
+        "ui-review",
+        "ux-audit",
+        "wcag"
       ],
-      "pushed_at": "2026-12-16T13:06:13Z",
+      "pushed_at": "2026-12-17T07:55:02Z",
       "trending": true,
-      "crawled_at": "2026-12-16T13:07:47.939437"
+      "crawled_at": "2026-12-17T07:59:41.827989"
     },
     {
-      "name": "hamilton-sky/feature-flow",
-      "description": "Plan a feature as a ticket graph, then build, gate and review it with Claude Code: skills, agents and scripts",
-      "link": "https://github.com/hamilton-sky/feature-flow",
+      "name": "farisbasha/rewrite-anything",
+      "description": "Rewrite any application. Prove nothing changed. A migration harness for coding agents: rules for every phase, a state file that says what to do next, and a deterministic judge that decides when a step is done. Pre-release.",
+      "link": "https://github.com/farisbasha/rewrite-anything",
       "category": "Web Design",
       "source": "github-trending",
       "stars": 0,
-      "forks": 0,
-      "language": "Python",
+      "forks": 3,
+      "language": "TypeScript",
       "topics": [
         "agent-skills",
-        "ai-coding",
+        "ai-agents",
+        "api-testing",
         "claude-code",
-        "workflow"
+        "cli",
+        "code-migration",
+        "codex",
+        "coding-agents",
+        "cursor",
+        "deterministic",
+        "expo",
+        "mcp",
+        "migration",
+        "migration-harness",
+        "react-native",
+        "rewrite",
+        "swiftui",
+        "visual-regression"
       ],
-      "pushed_at": "2026-12-16T13:03:35Z",
+      "pushed_at": "2026-12-17T07:59:30Z",
       "trending": true,
-      "crawled_at": "2026-12-16T13:07:47.939572"
-    },
-    {
-      "name": "Vaucanson-Maillardet/glasslab",
-      "description": "Interactive Liquid Glass for the web · 48 UI components, 30 materials and a portable agent skill. Offline HTML, CSS and WebGL 2.",
-      "link": "https://github.com/Vaucanson-Maillardet/glasslab",
-      "category": "Web Design",
-      "source": "github-trending",
-      "stars": 0,
-      "forks": 0,
-      "language": "HTML",
-      "topics": [
-        "agent-skills",
-        "codex-skill",
-        "glassmorphism",
-        "liquid-glass",
-        "webgl2"
-      ],
-      "pushed_at": "2026-12-16T13:05:07Z",
-      "trending": true,
-      "crawled_at": "2026-12-16T13:07:47.939509"
+      "crawled_at": "2026-12-17T07:59:41.827752"
     },
     {
       "name": "czlonkowski/n8n-code-javascript",
@@ -3932,6 +3892,6 @@
       "crawled_at": "2026-02-02T17:07:33.816746"
     }
   ],
-  "total": 267,
-  "updated_at": "2026-12-16T13:07:47.939748"
+  "total": 265,
+  "updated_at": "2026-12-17T07:59:41.828180"
 }
